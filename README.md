@@ -1,1 +1,0 @@
-# sukeldumine0812synna
